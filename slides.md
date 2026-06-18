@@ -156,7 +156,28 @@ fonts:
 
 ---
 
-<div class="kicker">06 / LOCAL AI</div>
+<div class="kicker">06 / DEMO VIDEO</div>
+<h2>演示视频：端到端闭环实机效果</h2>
+
+<div class="video-slide">
+  <div class="video-frame">
+    <iframe
+      src="https://player.bilibili.com/player.html?bvid=BV1YeDxBXEZy&page=1&autoplay=0"
+      title="Spark Home Brain demo video"
+      allowfullscreen
+      allow="fullscreen; picture-in-picture"
+    ></iframe>
+  </div>
+  <div class="video-note">
+    <b>Bilibili Demo</b>
+    <p>现场网络或 iframe 受限时，可直接打开原视频链接。</p>
+    <a href="https://www.bilibili.com/video/BV1YeDxBXEZy/?vd_source=2106a2aafd5323d5add62f1a44cd2c26#reply116375041414936" target="_blank">打开视频</a>
+  </div>
+</div>
+
+---
+
+<div class="kicker">07 / LOCAL AI</div>
 <h2>为什么 DGX Spark 适合家庭常驻 AI 管家</h2>
 
 <div class="metric-row">
@@ -186,7 +207,7 @@ fonts:
 
 <div class="slide-grid two engineering-grid">
   <div>
-    <div class="kicker">07 / ENGINEERING</div>
+    <div class="kicker">08 / ENGINEERING</div>
     <h2>稳定优先的推理参数与部署策略</h2>
     <p class="lead">Hackathon 交付更看重可演示、可复现、可解释。我们把参数窗口收敛到单用户交互稳定优先。</p>
   </div>
@@ -206,7 +227,7 @@ fonts:
 
 ---
 
-<div class="kicker">08 / RESULTS</div>
+<div class="kicker">09 / RESULTS</div>
 <h2>当前测试环境下，链路已经能闭环演示</h2>
 
 <div class="result-board">
@@ -234,7 +255,7 @@ fonts:
 
 <div class="slide-grid two image-right">
   <div>
-    <div class="kicker">09 / DIFFERENTIATION</div>
+    <div class="kicker">10 / DIFFERENTIATION</div>
     <h2>从“规则自动化”到“AI 家庭管家”</h2>
     <div class="compare">
       <div>
@@ -256,7 +277,7 @@ fonts:
 
 ---
 
-<div class="kicker">10 / ROADMAP</div>
+<div class="kicker">11 / ROADMAP</div>
 <h2>下一步：从可用走向可靠照护</h2>
 
 <div class="roadmap">
