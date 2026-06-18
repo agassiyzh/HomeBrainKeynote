@@ -1,7 +1,7 @@
 {
   "scripts": {
     "dev": "slidev --remote",
-    "build": "slidev build --out dist --base /HomeBrainKeynote/ --router-mode hash",
+    "build": "slidev build --out dist --base ./ --router-mode hash",
     "export": "slidev export --output outputs/spark-home-brain.pdf"
   },
   "dependencies": {
